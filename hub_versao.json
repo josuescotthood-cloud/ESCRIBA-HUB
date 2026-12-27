@@ -1,6 +1,6 @@
 {
-  "versao": "1.0.65",
+  "versao": "1.0.66",
   "url_download": "https://github.com/josuescotthood-cloud/ESCRIBA-HUB/releases/latest",
-  "notas": "Detecção automática de Capa de IP via Ctrl+C/PDF no Chrome, extração do Policial Responsável no termo de autuação e Painel v1.0.10.",
+  "notas": "Extensão oficial Chrome/Edge embutida no instalador (botão Extensão / IP) para leitura automática de Capas de IP em PDF em todas as estações.",
   "publicado_em": "2026-12-27"
 }
