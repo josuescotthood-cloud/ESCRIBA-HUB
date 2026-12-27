@@ -1,6 +1,6 @@
 {
-  "versao": "1.0.70",
+  "versao": "1.0.72",
   "url_download": "https://github.com/josuescotthood-cloud/ESCRIBA-HUB/releases/latest",
-  "notas": "v1.0.70: Painel de Controle v1.0.9 (puxa delegacia e policiais do HUB para filtro, le PDF comprimido direto, define responsavel no lancamento), Favorito IP corrigido e extracao robusta de PDF.",
+  "notas": "v1.0.72: Painel de Controle v1.0.9 (puxa delegacia e policiais do HUB para filtro, le PDF comprimido direto, define responsavel no lancamento), Favorito IP corrigido e extracao robusta de PDF.",
   "publicado_em": "2026-12-27"
 }
